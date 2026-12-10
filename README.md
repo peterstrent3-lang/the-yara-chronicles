@@ -9,15 +9,15 @@ No build step, no server, no database. It works on GitHub Pages as-is.
 ## What's in here
 
 - `index.html` — the whole site: book trailer, story overview, characters,
-  Vey'kar species, Kijani, outline, disclaimer, and the prologue + Chapters 1–19
-  in full text with audiobook players (19 of 20 chapters, 643 min 59 sec total).
-- `assets/` — chapter MP3s (prologue 6:44, Ch1 24:18, Ch2 16:43, Ch3 23:00, Ch4 29:29, Ch5 32:35, Ch6 35:53, Ch7 34:50, Ch8 33:52, Ch9 34:15, Ch10 34:18, Ch11 35:31, Ch12 34:48, Ch13 38:54, Ch14 38:55, Ch15 37:53, Ch16 38:18, Ch17 38:52, Ch18 37:36, Ch19 37:08), story-overview + 6 trailer
+  Vey'kar species, Kijani, outline, disclaimer, and the prologue + Chapters 1–20
+  in full text with audiobook players (20 of 20 chapters, 683 min 1 sec total).
+- `assets/` — chapter MP3s (prologue 6:44, Ch1 24:18, Ch2 16:43, Ch3 23:00, Ch4 29:29, Ch5 32:35, Ch6 35:53, Ch7 34:50, Ch8 33:52, Ch9 34:15, Ch10 34:18, Ch11 35:31, Ch12 34:48, Ch13 38:54, Ch14 38:55, Ch15 37:53, Ch16 38:18, Ch17 38:52, Ch18 37:36, Ch19 37:08, Ch20 39:02), story-overview + 6 trailer
   narration clips, hero + 4 trailer images, and the site artwork.
 - `icon.webp` — site icon (not currently referenced by the page).
 - `.nojekyll` — tells GitHub Pages to serve the files exactly as they are.
 
 Features: click-to-listen read-along (tap any story paragraph and the audio
-jumps to that part — 1,604 mapped paragraphs), native audio players, autoplay
+jumps to that part — 1,654 mapped paragraphs), native audio players, autoplay
 toggle (off by default), pause-when-you-leave, and a Now Playing bar.
 
 ## How to deploy (GitHub Pages)
@@ -46,7 +46,7 @@ toggle (off by default), pause-when-you-leave, and a Now Playing bar.
 
 ## Updating the site later
 
-When a new chapter is written (Chapter 20 is next), replace `index.html` and
+When a new chapter is written (Book 1 is complete — all 20 chapters are written), replace `index.html` and
 add the new chapter's MP3 to `assets/` in the repo (same upload flow), and
 the live site updates automatically. The URL stays the same — no new links.
 
