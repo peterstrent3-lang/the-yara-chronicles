@@ -10,7 +10,7 @@ No build step, no server, no database. It works on GitHub Pages as-is.
 
 - `index.html` — the whole site: book trailer, story overview, characters,
   Vey'kar species, Kijani, outline, disclaimer, and the prologue + Chapters 1–20
-  in full text with audiobook players (20 of 20 chapters, 682 min 32 sec total).
+  in full text with audiobook players (20 of 20 chapters, 682 min 24 sec total).
 - `assets/` — chapter MP3s (prologue 6:44, Ch1 23:52, Ch2 17:51, Ch3 22:52, Ch4 29:27, Ch5 32:37, Ch6 35:41, Ch7 34:25, Ch8 33:59, Ch9 34:31, Ch10 34:30, Ch11 35:25, Ch12 34:34, Ch13 38:39, Ch14 38:34, Ch15 37:57, Ch16 38:18, Ch17 38:55, Ch18 37:35, Ch19 37:07, Ch20 38:59), story-overview + 6 trailer
   narration clips, hero + 4 trailer images, and the site artwork.
 - `icon.webp` — site icon (not currently referenced by the page).
